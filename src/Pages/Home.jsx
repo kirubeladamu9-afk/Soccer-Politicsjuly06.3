@@ -13,36 +13,36 @@ const Home = () => {
     return (
         <div>
             <HeroBanner1
-                subtitle="<span>የምርምር ዲጂታል መድረክ</span>እግር ኳስ ህግ እና ስልጣን የሚገናኙበት"
-                title="እግር ኳስ በፖለቲካ፣ ህግ እና ማህበረሰብ"
-                content="እግር ኳስ ከአሁን በኋላ ስፖርት ብቻ አይደለም፤ በዓለም አቀፍ ደረጃ የፖለቲካ መሳሪያ እንዲሁም ውስብስብ የህግ መድረክ ነው። ይህ ፕሮጀክት የፖለቲካ መሪዎች እግር ኳስን እንዴት እንደሚጠቀሙበት፣ ስፖርቱ የህብረተሰባችንን ማንነት እንዴት እንደሚያንፀባርቅ እንዲሁም እግር ኳስን የሚገዙትን የህግ ማዕቀፎች ያጠናል።"
-                btnname="ጽሁፎች ይመልከቱ"
+                subtitle="<span>አዲስ ፕሮጀክት — New Platform</span>እግር ኳስ ከሜዳው በላይ ነው"
+                title="ፖለቲካ፣ ሕግ፣ ማህበረሰብ — እኛ በሦስቱም እንመረምራለን។ Football is more than the game; it's politics, law, and society."
+                content="Football is a stage for geopolitics, a contested legal arena, and a mirror of society."
+                btnname="የመጀመሪያውን መጣጥፍ ያንብቡ"
                 btnurl="/blog"
-                btntwo="ፕሮጀክት ስለ"
+                btntwo="ፖድካስት ያድምጡ"
                 btn2url="/"
         ></HeroBanner1>
         <br/>
             <About1
                 img1="/assets/images/about/aboutThumb1_1.png"
                 img2="/assets/images/about/aboutThumb1_2.png"
-                subtitle="ፕሮጀክት ስለ"
-                title="እግር ኳስ ፖለቲካዊ እና ህጋዊ ስልጣን ስለ ጥልቅ ጥናት"
-                content="እኛ የሞላ መች ሆነን ከአድናቂ ፣ ከፖሊሲ አውጪ ፣ ከተመራማሪ እና ከህግ ባለሙያዎች የሚጠበቁትን - በእግር ኳስ፣ ህግ እና ማህበረሰብ መካከል ያለውን ትስስር ለመስብሰብ ነው።"
+                subtitle="ለምን ይሄን ጀመርኩ?"
+                title="እግር ኳስ ከሜዳው በላይ ነው። የጂኦፖለቲካ ምድረፈላ፣ የተከራከረ ሕጋዊ ሜዳ፣ እና የማህበረሰብ መስተዋር።"
+                content="ለደጋፊዎች፣ ለፖሊሲ አውጪዎች፣ ለጠንቃቃ ተመራማሪዎች፣ እና ለሕጋዊ ባለሙያዎች — ከማጅ ትንተና በላይ የሆነውን እንሰጣለን።"
                 FeatureList={[
-                    "እግር ኳስ ፖለቲካዊ እና ህጋዊ ገፅታዎች ላይ ጥልቅ ምርምር።",
-                    "በፖለቲካ ሳይንቲስቶች፣ በስፖርት ጠበቆች እና በሶሺዮሎጂስቶች ግምገማ።",
-                    "ጽሁፎች፣ ምርምር ወረቀቶች፣ ፖድካስቶች፣ ቪዲዮዎች እና ተግባቦታዊ ሪከታዎች።",
+                    "ጽሁፎች",
+                    "ፖድካስት",
+                    "ስለ እኛ",
                 ]}
-                btnname="ተልእኮአችን ይወቁ"
+                btnname="አግባብ"
                 btnurl="/"
             ></About1>
             <HowWork></HowWork>
         <Feature1></Feature1>
         <Feature2></Feature2>
             <Cta1
-                subtitle="ውይይቱን ይቀላቀሉ"
-                title="ስለ እግር ኳስ ህግ እና ፖለቲካ አዲስ ምርምር ለመከታተል ይመዝገቡ።"
-                content="ስለ እግር ኳስ ፖለቲካ እና ህግ አዲስ ጽሁፎች፣ ወረቀቶች እና ተግባቦታዊ ባህሪያት በመልካ ሳጥንዎ ይቀበሉ።"
+                subtitle="ወርሃዊ ደብዳቤያችንን ይመዝገቡ"
+                title="አዲስ መጣጥፎችን እና ፖድካስት ክፍሎችን በቀጥታ ወደ ኢሜይልዎ ይቀበሉ።"
+                content="ኢሜይል አድራሻዎ"
                 btnurl1="/"
                 btnurl2="/"
                 img="/assets/images/cta/subscribe.webp"
