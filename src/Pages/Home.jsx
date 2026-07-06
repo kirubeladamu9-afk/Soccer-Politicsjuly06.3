@@ -14,7 +14,7 @@ const Home = () => {
         <div>
             <HeroBanner1
                 subtitle="<span>አዲስ ፕሮጀክት — New Platform</span>እግር ኳስ ከሜዳው በላይ ነው"
-                title="ፖለቲካ፣ ሕግ፣ ማህበረሰብ — እኛ በሦስቱም እንመረምራለን។ Football is more than the game; it's politics, law, and society."
+                title="ፖለቲካ፣ ሕግ፣ ማህበረሰብ — እኛ በሦስቱም እንመረምራለን።"
                 content="Football is a stage for geopolitics, a contested legal arena, and a mirror of society."
                 btnname="የመጀመሪያውን መጣጥፍ ያንብቡ"
                 btnurl="/blog"
