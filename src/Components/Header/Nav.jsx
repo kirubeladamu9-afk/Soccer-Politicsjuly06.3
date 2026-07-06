@@ -6,31 +6,25 @@ export default function Nav({ setMobileToggle }) {
       <ul className="cs_nav_list fw-medium">
         <li>
           <Link to="" onClick={() => setMobileToggle(false)}>
-            Home
+            መጣጥፎች
           </Link>
         </li>
 
         <li>
           <Link to="" onClick={() => setMobileToggle(false)}>
-            About
+            ፖድካስት
           </Link>
         </li>
 
         <li>
           <Link to="" onClick={() => setMobileToggle(false)}>
-            Features
+            ስለ እኛ
           </Link>
         </li>
 
         <li>
           <Link to="" onClick={() => setMobileToggle(false)}>
-            Blog
-          </Link>
-        </li>
-
-        <li>
-          <Link to="" onClick={() => setMobileToggle(false)}>
-            Contact
+            አግባብ
           </Link>
         </li>
       </ul>

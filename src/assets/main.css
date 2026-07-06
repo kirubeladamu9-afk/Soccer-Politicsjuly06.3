@@ -2913,6 +2913,10 @@ input[type=radio]:checked ~ label::before {
   line-height: 34px;
   letter-spacing: -0.48px;
   margin-bottom: 1px;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 .fancy-box.style2 .content .text {
   color: var(--text);
@@ -2922,6 +2926,10 @@ input[type=radio]:checked ~ label::before {
   font-weight: 500;
   line-height: 28px;
   letter-spacing: -0.32px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 .fancy-box.style3 {
   display: flex;
@@ -5933,7 +5941,7 @@ input.main-search-input::placeholder {
 .intro-wrapper.style1 .intro-thumb .main-thumb {
   position: relative;
   z-index: 3;
-  top: 47px;
+  top: 10px;
 }
 @media (max-width: 767px) {
   .intro-wrapper.style1 .intro-thumb .main-thumb {

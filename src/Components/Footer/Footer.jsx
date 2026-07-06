@@ -13,7 +13,7 @@ const Footer = () => {
                             <div className="single-footer-widget">
                                 <div className="widget-head">
                                     <Link to="/">
-                                        <img src="/assets/images/logo/football-politics-logo.webp" alt="Football & Politics" width="200" height="80" />
+                                        <img src="/public/assets/images/logo/sports-politics-logo.webp" alt="Football & Politics" width="200" height="80" />
                                     </Link>
                                 </div>
                                 <div className="footer-content">
@@ -27,22 +27,17 @@ const Footer = () => {
                         <div className="col-xl-2 col-lg-4 col-md-6 ps-lg-5 wow fadeInUp" data-wow-delay=".4s">
                             <div className="single-footer-widget">
                                 <div className="widget-head">
-                                    <h3>ጉዳዮች</h3>
+                                    <h3>ፖለቲካ እና ሥልጣን</h3>
                                 </div>
                                 <ul className="list-area">
                                     <li>
                                         <Link to="/">
-                                            ፖለቲካ እና ስልጣን
+                                            እግር ኳስ የሥልጣን ሜዳ ነው። ማን ይቆጣጠራል? ማን ያሸንፋል? ከኢኤፍኤፍ ገዢነት እስከ ዓለም አቀፍ ፌዴሬሽኖች ድረስ።
                                         </Link>
                                     </li>
                                     <li>
                                         <Link to="/">
-                                            ህግ እና አስተዳደር
-                                        </Link>
-                                    </li>
-                                    <li>
-                                        <Link to="/">
-                                            ማህበረሰብ እና ስነ-ምግባር
+                                            ተጨማሪ ያንብቡ →
                                         </Link>
                                     </li>
                                 </ul>
@@ -51,27 +46,17 @@ const Footer = () => {
                         <div className="col-xl-2 col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".8s">
                             <div className="single-footer-widget">
                                 <div className="widget-head">
-                                    <h3>ዳሰሳ</h3>
+                                    <h3>ሕግ እና ገዢነት</h3>
                                 </div>
                                 <ul className="list-area">
                                     <li>
                                         <Link to="/">
-                                            ስለ ብዙ
+                                            እግር ኳስ የሕግ ሜዳ ነው። ውል፣ ውዝግብ፣ ደንብ፣ መብት። ከኢትዮጵያ የሥራ ሕግ እስከ ፊፋ ደንቦች ድረስ።
                                         </Link>
                                     </li>
                                     <li>
                                         <Link to="/">
-                                            ባህሪዎች
-                                        </Link>
-                                    </li>
-                                    <li>
-                                        <Link to="/">
-                                            ብሎግ
-                                        </Link>
-                                    </li>
-                                    <li>
-                                        <Link to="/">
-                                            ከእኛ ጋር ይገናኙ
+                                            ተጨማሪ ያንብቡ →
                                         </Link>
                                     </li>
                                 </ul>
@@ -112,7 +97,7 @@ const Footer = () => {
                 <div className="container">
                     <div className="footer-wrapper d-flex align-items-center justify-content-between">
                         <p className="wow fadeInLeft" data-wow-delay=".3s">
-                            © 2026 በ EKD Tech የጣልቀት። ሁሉም መብቶች የተጠበቁ ናቸው።
+                            © 2026 እግር ኳስ፣ ፖለቲካና ሕግ። ሁሉም መብቶች የተጠበቁ ናቸው።
                         </p>
                         <ul className="social-links" data-wow-delay=".5s">
                             <li> <a href="#"><i className="bi bi-twitter"></i></a> </li>
