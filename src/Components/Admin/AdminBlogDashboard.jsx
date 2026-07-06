@@ -139,20 +139,20 @@ const AdminBlogDashboard = ({ onLogout }) => {
       <style jsx>{`
         .admin-dashboard {
           min-height: 100vh;
-          background: #f5f5f5;
+          background: #f8fafc;
         }
 
         .admin-header {
-          background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+          background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
           color: white;
-          padding: 20px 0;
-          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+          padding: 24px 0;
+          box-shadow: 0 4px 20px rgba(30, 60, 114, 0.15);
         }
 
         .admin-header-content {
           max-width: 1400px;
           margin: 0 auto;
-          padding: 0 20px;
+          padding: 0 24px;
           display: flex;
           justify-content: space-between;
           align-items: center;
@@ -161,118 +161,132 @@ const AdminBlogDashboard = ({ onLogout }) => {
         .admin-header h1 {
           margin: 0;
           font-size: 28px;
+          font-weight: 700;
+          letter-spacing: -0.5px;
         }
 
         .logout-btn {
-          padding: 8px 16px;
-          background: rgba(255, 255, 255, 0.2);
+          padding: 10px 20px;
+          background: rgba(255, 255, 255, 0.15);
           color: white;
-          border: 1px solid rgba(255, 255, 255, 0.5);
-          border-radius: 4px;
+          border: 1px solid rgba(255, 255, 255, 0.3);
+          border-radius: 6px;
           cursor: pointer;
           font-size: 14px;
-          transition: background 0.3s;
+          font-weight: 500;
+          transition: all 0.3s ease;
         }
 
         .logout-btn:hover {
-          background: rgba(255, 255, 255, 0.3);
+          background: rgba(255, 255, 255, 0.25);
+          border-color: rgba(255, 255, 255, 0.4);
         }
 
         .admin-container {
           display: flex;
           max-width: 1400px;
           margin: 0 auto;
-          padding: 20px;
-          gap: 20px;
+          padding: 32px 24px;
+          gap: 28px;
         }
 
         .admin-sidebar {
-          width: 200px;
+          width: 220px;
           background: white;
-          border-radius: 8px;
-          padding: 20px;
+          border-radius: 10px;
+          padding: 24px;
           height: fit-content;
-          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+          box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+          border: 1px solid #e5e7eb;
         }
 
         .admin-nav {
           display: flex;
           flex-direction: column;
-          gap: 10px;
+          gap: 8px;
         }
 
         .nav-btn {
           padding: 12px 16px;
           background: transparent;
-          border: 1px solid #ddd;
-          border-radius: 4px;
+          border: 1px solid transparent;
+          border-radius: 8px;
           cursor: pointer;
           font-size: 14px;
+          font-weight: 500;
           text-align: left;
-          transition: all 0.3s;
+          color: #374151;
+          transition: all 0.3s ease;
         }
 
         .nav-btn:hover {
-          background: #f5f5f5;
+          background: #f3f4f6;
+          color: #1e3c72;
         }
 
         .nav-btn.active {
-          background: #667eea;
+          background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%);
           color: white;
-          border-color: #667eea;
+          border-color: transparent;
         }
 
         .admin-main {
           flex: 1;
           background: white;
-          border-radius: 8px;
-          padding: 30px;
-          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+          border-radius: 10px;
+          padding: 32px;
+          box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+          border: 1px solid #e5e7eb;
         }
 
         .filter-bar {
           display: flex;
           justify-content: space-between;
           align-items: center;
-          margin-bottom: 30px;
-          padding-bottom: 20px;
-          border-bottom: 1px solid #eee;
+          margin-bottom: 32px;
+          padding-bottom: 24px;
+          border-bottom: 2px solid #f3f4f6;
         }
 
         .filter-bar h2 {
           margin: 0;
           font-size: 20px;
-          color: #333;
+          font-weight: 600;
+          color: #1f2937;
         }
 
         .filter-buttons {
           display: flex;
-          gap: 10px;
+          gap: 12px;
         }
 
         .filter-btn {
-          padding: 8px 16px;
-          background: #f5f5f5;
-          border: 1px solid #ddd;
-          border-radius: 4px;
+          padding: 8px 18px;
+          background: #f3f4f6;
+          border: 1px solid #d1d5db;
+          border-radius: 6px;
           cursor: pointer;
-          font-size: 14px;
-          transition: all 0.3s;
+          font-size: 13px;
+          font-weight: 500;
+          color: #374151;
+          transition: all 0.3s ease;
         }
 
         .filter-btn:hover {
-          background: #e8e8e8;
+          background: #e5e7eb;
+          border-color: #9ca3af;
         }
 
         .filter-btn.active {
-          background: #667eea;
+          background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%);
           color: white;
-          border-color: #667eea;
+          border-color: transparent;
         }
 
         @media (max-width: 768px) {
           .admin-container {
             flex-direction: column;
+            gap: 20px;
           }
 
           .admin-sidebar {
@@ -285,7 +299,7 @@ const AdminBlogDashboard = ({ onLogout }) => {
 
           .filter-bar {
             flex-direction: column;
-            gap: 15px;
+            gap: 16px;
             align-items: flex-start;
           }
         }

@@ -58,8 +58,13 @@ const BlogPostList = ({ posts, onEdit, onDelete }) => {
       <style jsx>{`
         .empty-state {
           text-align: center;
-          padding: 60px 20px;
-          color: #999;
+          padding: 80px 20px;
+          color: #9ca3af;
+        }
+
+        .empty-state p {
+          font-size: 15px;
+          margin: 0;
         }
 
         .posts-table-wrapper {
@@ -69,33 +74,39 @@ const BlogPostList = ({ posts, onEdit, onDelete }) => {
         .posts-table {
           width: 100%;
           border-collapse: collapse;
-          margin-top: 20px;
         }
 
         .posts-table th {
-          background: #f9f9f9;
-          padding: 12px 16px;
+          background: linear-gradient(135deg, #f9fafb 0%, #f3f4f6 100%);
+          padding: 14px 16px;
           text-align: left;
-          font-size: 13px;
-          font-weight: 600;
-          color: #333;
-          border-bottom: 2px solid #eee;
+          font-size: 12px;
+          font-weight: 700;
+          color: #374151;
+          border-bottom: 2px solid #e5e7eb;
+          letter-spacing: 0.5px;
+          text-transform: uppercase;
         }
 
         .posts-table td {
-          padding: 12px 16px;
-          border-bottom: 1px solid #eee;
+          padding: 14px 16px;
+          border-bottom: 1px solid #f3f4f6;
           font-size: 14px;
-          color: #666;
+          color: #4b5563;
+        }
+
+        .posts-table tbody tr {
+          transition: all 0.3s ease;
         }
 
         .posts-table tbody tr:hover {
-          background: #fafafa;
+          background: #f9fafb;
+          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
         }
 
         .title-cell {
-          color: #333;
-          font-weight: 500;
+          color: #1f2937;
+          font-weight: 600;
           max-width: 200px;
           overflow: hidden;
           text-overflow: ellipsis;
@@ -104,26 +115,27 @@ const BlogPostList = ({ posts, onEdit, onDelete }) => {
 
         .date-cell {
           font-size: 13px;
-          color: #999;
+          color: #9ca3af;
         }
 
         .status-badge {
           display: inline-block;
-          padding: 4px 12px;
-          border-radius: 20px;
+          padding: 6px 14px;
+          border-radius: 6px;
           font-size: 12px;
-          font-weight: 600;
+          font-weight: 700;
           text-transform: capitalize;
+          letter-spacing: 0.3px;
         }
 
         .status-published {
-          background: #d4edda;
-          color: #155724;
+          background: #dcfce7;
+          color: #166534;
         }
 
         .status-draft {
-          background: #fff3cd;
-          color: #856404;
+          background: #fef3c7;
+          color: #b45309;
         }
 
         .actions-cell {
@@ -133,31 +145,35 @@ const BlogPostList = ({ posts, onEdit, onDelete }) => {
 
         .btn-action {
           padding: 6px 12px;
-          border: none;
-          border-radius: 4px;
+          border: 1px solid;
+          border-radius: 6px;
           font-size: 12px;
           cursor: pointer;
           font-weight: 600;
-          transition: all 0.3s;
+          transition: all 0.3s ease;
           white-space: nowrap;
         }
 
         .btn-action.edit {
-          background: #e3f2fd;
-          color: #1976d2;
+          background: #eff6ff;
+          color: #0369a1;
+          border-color: #bae6fd;
         }
 
         .btn-action.edit:hover {
-          background: #bbdefb;
+          background: #e0f2fe;
+          border-color: #7dd3fc;
         }
 
         .btn-action.delete {
-          background: #ffebee;
-          color: #d32f2f;
+          background: #fee2e2;
+          color: #dc2626;
+          border-color: #fecaca;
         }
 
         .btn-action.delete:hover {
-          background: #ffcdd2;
+          background: #fecaca;
+          border-color: #f87171;
         }
 
         @media (max-width: 768px) {
@@ -167,7 +183,7 @@ const BlogPostList = ({ posts, onEdit, onDelete }) => {
 
           .posts-table th,
           .posts-table td {
-            padding: 8px;
+            padding: 10px;
           }
 
           .title-cell {

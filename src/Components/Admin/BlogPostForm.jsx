@@ -161,17 +161,19 @@ const BlogPostForm = ({ post, onSubmit, onCancel }) => {
 
       <style jsx>{`
         .blog-form {
-          max-width: 800px;
+          max-width: 850px;
         }
 
         .blog-form h2 {
           margin-top: 0;
-          margin-bottom: 30px;
-          color: #333;
+          margin-bottom: 32px;
+          color: #1f2937;
+          font-size: 24px;
+          font-weight: 700;
         }
 
         .form-group {
-          margin-bottom: 20px;
+          margin-bottom: 24px;
         }
 
         .form-row {
@@ -182,87 +184,100 @@ const BlogPostForm = ({ post, onSubmit, onCancel }) => {
 
         .form-group label {
           display: block;
-          margin-bottom: 8px;
-          color: #333;
+          margin-bottom: 10px;
+          color: #374151;
           font-weight: 600;
           font-size: 14px;
+          letter-spacing: 0.3px;
         }
 
         .form-group input,
         .form-group textarea,
         .form-group select {
           width: 100%;
-          padding: 10px 12px;
-          border: 1px solid #ddd;
-          border-radius: 4px;
+          padding: 12px 14px;
+          border: 2px solid #e5e7eb;
+          border-radius: 8px;
           font-size: 14px;
           font-family: inherit;
           box-sizing: border-box;
+          background: #f9fafb;
+          transition: all 0.3s ease;
         }
 
         .form-group input:focus,
         .form-group textarea:focus,
         .form-group select:focus {
           outline: none;
-          border-color: #667eea;
-          box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+          border-color: #2a5298;
+          background: white;
+          box-shadow: 0 0 0 4px rgba(42, 82, 152, 0.1);
         }
 
         .form-group input.error,
         .form-group textarea.error,
         .form-group select.error {
-          border-color: #e74c3c;
+          border-color: #dc2626;
+          background: #fef2f2;
         }
 
         .error-text {
-          color: #e74c3c;
+          color: #dc2626;
           font-size: 12px;
-          margin-top: 4px;
+          margin-top: 6px;
           display: block;
+          font-weight: 500;
         }
 
         .form-group textarea {
           resize: vertical;
-          min-height: 150px;
+          min-height: 180px;
+          font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
 
         .form-actions {
           display: flex;
-          gap: 10px;
-          margin-top: 30px;
-          padding-top: 20px;
-          border-top: 1px solid #eee;
+          gap: 12px;
+          margin-top: 36px;
+          padding-top: 24px;
+          border-top: 2px solid #f3f4f6;
         }
 
         .btn-submit,
         .btn-cancel {
-          padding: 12px 24px;
+          padding: 12px 28px;
           border: none;
-          border-radius: 4px;
+          border-radius: 8px;
           font-size: 14px;
           font-weight: 600;
           cursor: pointer;
-          transition: all 0.3s;
+          transition: all 0.3s ease;
+          letter-spacing: 0.3px;
         }
 
         .btn-submit {
-          background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+          background: linear-gradient(135deg, #2a5298 0%, #1e3c72 100%);
           color: white;
         }
 
         .btn-submit:hover {
           transform: translateY(-2px);
-          box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+          box-shadow: 0 10px 25px rgba(42, 82, 152, 0.3);
+        }
+
+        .btn-submit:active {
+          transform: translateY(0);
         }
 
         .btn-cancel {
-          background: #f5f5f5;
-          color: #333;
-          border: 1px solid #ddd;
+          background: #f3f4f6;
+          color: #374151;
+          border: 1px solid #d1d5db;
         }
 
         .btn-cancel:hover {
-          background: #e8e8e8;
+          background: #e5e7eb;
+          border-color: #9ca3af;
         }
 
         @media (max-width: 768px) {
