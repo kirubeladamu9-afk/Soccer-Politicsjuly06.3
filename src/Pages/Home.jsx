@@ -26,7 +26,7 @@ const Home = () => {
                 img1="/assets/images/about/aboutThumb1_1.png"
                 img2="/assets/images/about/aboutThumb1_2.png"
                 subtitle="ለምን ይሄን ጀመርኩ?"
-                title="እግር ኳስ ከሜዳው በላይ ነው። የጂኦፖለቲካ ምድረፈላ፣ የተከራከረ ሕጋዊ ሜዳ፣ እና የማህበረሰብ መስተዋር።"
+                title="እግር ኳስ ከሜዳው በላይ ነው።"
                 content="ለደጋፊዎች፣ ለፖሊሲ አውጪዎች፣ ለጠንቃቃ ተመራማሪዎች፣ እና ለሕጋዊ ባለሙያዎች — ከማጅ ትንተና በላይ የሆነውን እንሰጣለን።"
                 FeatureList={[
                     "ጽሁፎች",
