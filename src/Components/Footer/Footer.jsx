@@ -13,7 +13,7 @@ const Footer = () => {
                             <div className="single-footer-widget">
                                 <div className="widget-head">
                                     <Link to="/">
-                                        <img src="/assets/images/logo/football-politics-logo.webp" alt="Football & Politics" width="200" height="80" />
+                                        <img src="/public/assets/images/logo/sports-politics-logo.webp" alt="Football & Politics" width="200" height="80" />
                                     </Link>
                                 </div>
                                 <div className="footer-content">
