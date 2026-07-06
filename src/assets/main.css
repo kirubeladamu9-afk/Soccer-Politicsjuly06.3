@@ -2922,6 +2922,10 @@ input[type=radio]:checked ~ label::before {
   font-weight: 500;
   line-height: 28px;
   letter-spacing: -0.32px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 .fancy-box.style3 {
   display: flex;
