@@ -66,7 +66,7 @@ export default function Header1({ variant }) {
           <div className="cs_main_header_in">
             <div className="cs_main_header_left">
             <Link className="cs_site_branding" to="">
-                <img src="/public/assets/images/logo/sports-politics-logo.webp" alt="Football & Politics" width="200" height="80" />
+                <img src="/assets/images/logo/sports-politics-logo.webp" alt="Football & Politics" width="200" height="80" />
               </Link>
               </div>
               <div className="cs_main_header_center">
