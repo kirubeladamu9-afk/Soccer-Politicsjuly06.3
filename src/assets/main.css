@@ -5933,7 +5933,7 @@ input.main-search-input::placeholder {
 .intro-wrapper.style1 .intro-thumb .main-thumb {
   position: relative;
   z-index: 3;
-  top: 47px;
+  top: 10px;
 }
 @media (max-width: 767px) {
   .intro-wrapper.style1 .intro-thumb .main-thumb {
