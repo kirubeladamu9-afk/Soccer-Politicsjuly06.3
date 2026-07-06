@@ -23,6 +23,7 @@ import BlogStandardPage from "../Pages/BlogStandardPage";
 import BlogLeftPage from "../Pages/BlogLeftPage";
 import BlogDetaillsPage from "../Pages/BlogDetaillsPage";
 import FaqPage from "../Pages/FaqPage";
+import AdminBlogPage from "../Pages/AdminBlogPage";
 
 
 export const router = createBrowserRouter([
@@ -89,6 +90,10 @@ export const router = createBrowserRouter([
       {
         path: "/contact",
         element: <ContactPage></ContactPage>,
+      },
+      {
+        path: "/admin/blog",
+        element: <AdminBlogPage></AdminBlogPage>,
       },
 
       ],
